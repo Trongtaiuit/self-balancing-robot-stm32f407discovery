@@ -1,0 +1,9 @@
+../Core/Src/kalman_filter.c:72:6:Kalman_Init	16	static
+../Core/Src/kalman_filter.c:95:6:Kalman_SetAngle	16	static
+../Core/Src/kalman_filter.c:111:7:Kalman_GetAngle	56	static
+../Core/Src/kalman_filter.c:229:7:Kalman_GetRate	16	static
+../Core/Src/kalman_filter.c:238:7:Kalman_GetBias	16	static
+../Core/Src/kalman_filter.c:245:6:Kalman_SetQangle	16	static
+../Core/Src/kalman_filter.c:250:6:Kalman_SetQbias	16	static
+../Core/Src/kalman_filter.c:255:6:Kalman_SetRmeasure	16	static
+../Core/Src/kalman_filter.c:266:6:Kalman_Reset	16	static

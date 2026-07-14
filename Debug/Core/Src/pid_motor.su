@@ -1,0 +1,11 @@
+../Core/Src/pid_motor.c:23:6:PID_Init	32	static
+../Core/Src/pid_motor.c:36:7:PID_Compute	40	static
+../Core/Src/pid_motor.c:60:6:PID_Reset	16	static
+../Core/Src/pid_motor.c:68:6:Encoder_ReadAll	16	static
+../Core/Src/pid_motor.c:85:7:Encoder_GetAverageSpeed	4	static
+../Core/Src/pid_motor.c:93:6:Motor_SetPWM	16	static
+../Core/Src/pid_motor.c:128:6:Motor_Stop	8	static
+../Core/Src/pid_motor.c:142:6:Motor_Enable	4	static
+../Core/Src/pid_motor.c:148:6:Motor_Disable	8	static
+../Core/Src/pid_motor.c:156:7:Constrain	24	static
+../Core/Src/pid_motor.c:163:9:Constrain_Int	16	static
